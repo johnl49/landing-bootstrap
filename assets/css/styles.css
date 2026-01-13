@@ -1,0 +1,177 @@
+/* ============================
+   ESTILOS GENERALES
+============================ */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: 700;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* ============================
+   NAVBAR
+============================ */
+.navbar-brand {
+  letter-spacing: 0.5px;
+  font-size: 1.25rem;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* ============================
+   CARRUSEL PRINCIPAL
+============================ */
+#heroCarousel .carousel-item img {
+  filter: brightness(0.75);
+}
+
+.carousel-caption h5 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.carousel-caption p {
+  font-size: 1.1rem;
+}
+
+/* ============================
+   SERVICIOS
+============================ */
+#servicios .card {
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#servicios .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+#servicios .card-title {
+  font-size: 1.3rem;
+}
+
+/* ============================
+   PORTAFOLIO
+============================ */
+#portafolio .card {
+  border: none;
+  transition: transform 0.2s ease;
+}
+
+#portafolio .card:hover {
+  transform: scale(1.03);
+}
+
+/* ============================
+   BLOG
+============================ */
+#blog .card {
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#blog .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+#blog .card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+/* ============================
+   TESTIMONIOS
+============================ */
+#testimonios blockquote {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #444;
+}
+
+/* ============================
+   ACERCA DE NOSOTROS
+============================ */
+#acerca img {
+  border-radius: 10px;
+}
+
+/* ============================
+   CONTACTO
+============================ */
+#contacto .card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#contacto a {
+  text-decoration: none;
+}
+
+/* ============================
+   FOOTER
+============================ */
+footer {
+  font-size: 0.9rem;
+}
+
+footer h5, footer h6 {
+  font-weight: 700;
+}
+
+footer a {
+  color: #ddd;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+/* ============================
+   BOTONES
+============================ */
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+.btn-outline-primary:hover {
+  background-color: #0d6efd;
+  color: #fff;
+}
+
+/* ============================
+   MODALES
+============================ */
+.modal-content {
+  border-radius: 10px;
+}
+
+.modal-header {
+  background-color: #f1f1f1;
+  border-bottom: 1px solid #ddd;
+}
+
+.modal-title {
+  font-weight: 700;
+}
